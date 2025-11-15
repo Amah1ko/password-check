@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Strength Analysis using Combinatorics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Password Strength Analysis</h1>
+        <p class="subtitle">
+            This web app uses combinatorics to estimate password strength and crack time.
+        </p>
+
+        <form id="password-form">
+            <label for="password-input">Enter a password:</label>
+            <input type="password" id="password-input" required placeholder="Type your password here">
+            <button type="submit">Analyze</button>
+        </form>
+
+        <div id="result" class="result hidden">
+            <h2>Analysis Result</h2>
+            <p><strong>Password:</strong> <span id="res-password"></span></p>
+            <p><strong>Length:</strong> <span id="res-length"></span></p>
+            <p><strong>Character set size:</strong> <span id="res-charset"></span></p>
+            <p><strong>Total combinations:</strong> <span id="res-combinations"></span></p>
+            <p><strong>Estimated crack time (1B guesses/sec):</strong> <span id="res-time"></span></p>
+            <p><strong>Estimated strength:</strong> <span id="res-strength"></span></p>
+        </div>
+
+        <footer>
+            <p>Project: Password Strength Analysis using Combinatorics</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

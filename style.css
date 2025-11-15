@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 10px;
+}
+
+.container {
+    background: #020617;
+    border-radius: 16px;
+    padding: 24px 28px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    border: 1px solid #1f2937;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+}
+
+input[type="password"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #4b5563;
+    background: #020617;
+    color: #e5e7eb;
+}
+
+input[type="password"]::placeholder {
+    color: #6b7280;
+}
+
+button {
+    margin-top: 4px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+    transition: transform 0.1s ease, opacity 0.1s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.result {
+    border-top: 1px solid #1f2937;
+    padding-top: 16px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.result p {
+    margin-bottom: 6px;
+}
+
+footer {
+    margin-top: 16px;
+    font-size: 12px;
+    color: #6b7280;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Цвета для силы пароля */
+.strength-very-weak {
+    color: #f97373;
+}
+
+.strength-weak {
+    color: #fb923c;
+}
+
+.strength-moderate {
+    color: #facc15;
+}
+
+.strength-strong {
+    color: #4ade80;
+}
+
+.strength-very-strong {
+    color: #22c55e;
+}

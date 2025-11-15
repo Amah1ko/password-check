@@ -1,0 +1,101 @@
+# Password Strength Analysis using Combinatorics
+
+## Title and Objective
+**Title:** Password Strength Analysis using Combinatorics  
+**Objective:**  
+This project demonstrates how mathematical concepts — specifically **combinatorics** — can be applied to cybersecurity.  
+The goal is to build a simple **web application** that estimates how strong a password is by calculating the total number of possible combinations based on its length and character set.  
+The app helps users visualize how password complexity affects security and crack time.
+
+---
+
+## Background / Theory
+Password strength is directly tied to the number of possible password combinations that an attacker would have to try in a brute-force attack.
+
+If:
+- **n** = number of possible characters (e.g., 26 lowercase letters, 26 uppercase, 10 digits, 10 symbols)
+- **L** = length of the password  
+
+Then the total number of combinations is:
+
+N = n^L
+
+Assuming a computer can test 1 billion passwords per second, the estimated time to crack a password is:
+
+T = N / 10⁹
+
+The app uses this formula to estimate the crack time and classify the password as:
+**Very Weak**, **Weak**, **Moderate**, **Strong**, or **Very Strong**.
+
+---
+
+## Method / Approach
+**Tools and Technologies**
+- **HTML** — Page structure  
+- **CSS** — Styling and layout  
+- **JavaScript** — Password analysis and dynamic results  
+- **VS Code** — Development environment  
+- **GitHub Pages** — Deployment  
+
+**Steps**
+1. Created a responsive web page (`index.html`, `style.css`, `app.js`).
+2. Implemented JavaScript logic to:
+   - Detect which character sets are used in the password.
+   - Calculate total combinations using the formula \( n^L \).
+   - Estimate crack time assuming 1 billion guesses per second.
+   - Categorize password strength.
+3. Added color-coded strength indicators and clean UI design.
+4. Tested with various passwords and verified correctness.
+5. Published the site using **GitHub Pages** for public access.
+
+---
+
+## Results / Output
+When a user enters a password and clicks **Analyze**, the web app displays:
+- Password length  
+- Character set size  
+- Total combinations  
+- Estimated crack time  
+- Strength category  
+
+**Example Outputs:**
+
+| Password | Length | Charset Size | Total Combinations | Estimated Crack Time | Strength |
+|-----------|---------|---------------|--------------------|----------------------|-----------|
+| abc123    | 6       | 36            | 2.18e9             | 2.18 seconds         | Very Weak |
+| Abc12@    | 6       | 72            | 1.39e11            | 139 seconds          | Weak      |
+| Abc12@xyz!| 10      | 72            | 3.74e18            | ~118 years           | Very Strong |
+
+---
+
+## Analysis and Discussion
+The results confirm the exponential growth of password combinations with increasing length and variety of characters.  
+Even one additional symbol or character type significantly increases security.
+
+**Challenges faced:**
+- Determining a realistic but simple character set count.
+- Converting large numbers into readable time units.
+- Designing a clear UI to make mathematical output understandable.
+
+The project successfully shows how a small mathematical formula can have powerful implications for cybersecurity awareness.
+
+---
+
+## Conclusion
+Through this project, I learned how **combinatorics**, a concept from discrete mathematics, can be applied to measure password security.  
+I also improved my web development skills by combining **math, logic, and design** into a functional application.  
+
+Future improvements could include:
+- Adding entropy-based scoring.
+- Allowing variable attack speeds.
+- Implementing a progress bar or visual meter for strength.
+
+---
+
+## References
+- [MDN Web Docs – JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- [NIST SP 800-63B – Digital Identity Guidelines](https://pages.nist.gov/800-63-3/sp800-63b.html)
+- [GitHub Pages Documentation](https://pages.github.com/)
+- Stack Overflow discussions on password entropy and combinatorics
+
+
